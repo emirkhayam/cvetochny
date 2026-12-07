@@ -1,0 +1,14 @@
+.vercel
+
+# Локальные настройки и служебные папки ИИ-инструментов
+.claude/settings.local.json
+.agent/
+.agents/
+.cursor/
+.gemini/
+.impeccable/
+
+# Система
+Thumbs.db
+desktop.ini
+.DS_Store
