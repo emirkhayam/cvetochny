@@ -56,7 +56,7 @@
 
 ## Окружение и подводные камни
 
-- Windows 11, PowerShell 5.1. **Git не установлен**: `npx skills add` и `git clone` не работают; файлы с GitHub качать через `raw.githubusercontent.com` / GitHub API.
+- Windows 11, PowerShell 5.1. Git установлен (7.12.2026), но не в PATH текущей сессии: вызывать `& 'C:\Program Files\Git\cmd\git.exe'`. Репозиторий: https://github.com/emirkhayam/cvetochny (ветка `main`), вход в GitHub сохранён в Windows. Первый `push` пришлось делать из обычного терминала: Claude Code отключает интерактивные запросы входа.
 - PowerShell 5.1 читает `.ps1` без BOM как ANSI: кириллица внутри файла скрипта ломает парсер. В скриптах только ASCII, кириллические пути передавать параметрами.
 - `impeccable font-fetch` качает только latin-сабсеты. Кириллицу брать напрямую из CSS Google Fonts (сабсеты `cyrillic`, `cyrillic-ext`); шрифты уже лежат в `assets/fonts/`.
 - Unsplash закрыт защитой от ботов (401). Для заглушек работает API Wikimedia Commons, запросы с паузой 2–3 с.
